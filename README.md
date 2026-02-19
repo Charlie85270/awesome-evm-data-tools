@@ -51,6 +51,7 @@ Debugging Tools:
 - [ZettaBlock](https://zettablock.com/) - Decentralized platform for open and trustless AI development
 - [TokenFlow](https://tokenflow.live/) - Blockchain history as relational datasets, designed for querying
 - [ChainBase](https://platform.chainbase.com/) - All-in-one web3 data infrastructure for indexing, transforming, and utilizing large-scale on-chain data.
+- [Octav](https://octav.fi/api) - Multi-chain crypto portfolio tracking API. Track wallet holdings, DeFi protocol positions, transaction history, and token analytics across 20+ blockchains.
 
 ## Example Projects
 - [OP Analytics](https://github.com/ethereum-optimism/op-analytics) - Analytics tools and examples for Optimism blockchain
